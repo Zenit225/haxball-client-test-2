@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>HaxBall Performance Client</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>HaxBall Performance Client <span class="tag">fase 1 · spike</span></h1>
+  <p class="sub">Abre o HaxBall oficial com um medidor de desempenho. Nada aqui altera física, rede ou regras da partida.</p>
+
+  <section>
+    <label for="mode">Modo de renderização</label>
+    <select id="mode">
+      <option value="default">Padrão (V-Sync do sistema)</option>
+      <option value="uncapped">Sem limite de FPS / sem V-Sync</option>
+    </select>
+    <button id="play">Jogar HaxBall</button>
+    <p id="status" role="status"></p>
+  </section>
+
+  <section>
+    <h2>Como medir (antes/depois)</h2>
+    <ol>
+      <li>Entre numa sala. O medidor aparece no canto superior esquerdo.</li>
+      <li><kbd>F10</kbd> inicia a gravação; jogue 60 s; <kbd>F10</kbd> de novo para encerrar e salvar o relatório JSON.</li>
+      <li>Repita com o outro modo e compare os relatórios.</li>
+      <li><kbd>F9</kbd> mostra/oculta o medidor. <kbd>F12</kbd> abre o DevTools.</li>
+    </ol>
+    <p class="note">A "latência de entrada" medida é só o trecho tecla → próximo quadro dentro do navegador. Não inclui o tempo do monitor nem a rede.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
